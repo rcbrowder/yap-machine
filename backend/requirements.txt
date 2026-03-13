@@ -1,7 +1,7 @@
 fastapi==0.109.2
 uvicorn==0.27.1
 pydantic>=2.10.0
-pydantic-ai==0.0.30
+pydantic-ai==1.56.0
 numpy<2.0.0
 chromadb==0.4.22
 python-multipart==0.0.9
